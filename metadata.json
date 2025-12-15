@@ -1,0 +1,9 @@
+{
+  "name": "Kisaan Mitra",
+  "description": "AI-based weather–soil–crop advisory system offering hyperlocal guidance to farmers in Telugu and a dashboard for FPO officers.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera",
+    "geolocation"
+  ]
+}
